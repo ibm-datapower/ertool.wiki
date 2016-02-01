@@ -10,6 +10,8 @@ Result should be: BUILD SUCCESSFUL.
 
 ### Running  
 1. Use Windows Start->Run or Command Prompt to run the compiled jar:  
+java -jar c:\ertool_location\framework\dist\ErrorReport.jar -gui    
+Alternatively if the java -jar does not execute the gui you can call the main-class:  
 java -cp c:\ertool_location\framework\dist\ErrorReport.jar com.ibm.datapower.er.ERTool -gui  
 A GUI Prompt should appear with an Analytics and Transactions tab.  
 2. Click 'Browse Error Report' and specify the error report or post-mortem file you wish to analyze.  
