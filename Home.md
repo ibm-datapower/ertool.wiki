@@ -1,1 +1,1 @@
-Welcome to the ertool wiki!
+Click [Getting Started] for more details on the installation and compilation procedures.  Also visit https://www.ibm.com/developerworks/community/blogs/de2b7f3e-30c5-4172-be0f-2640ebb55d13/entry/ERTool_Analyze_your_configuration_against_best_practices?lang=en for a small demonstration of the tool.
